@@ -1,0 +1,51 @@
+{
+  "controles_qualite": {
+    "lignes_demi_horaires": 260064,
+    "horodatages_en_double": 33,
+    "jours_incomplets": 0,
+    "jours_temperature_manquants": 37,
+    "exemples_jours_manquants": [
+      "2021-04-30",
+      "2022-07-31",
+      "2022-08-31",
+      "2023-01-31",
+      "2023-02-28"
+    ],
+    "periode": "01/01/2016 - 31/10/2026",
+    "nb_jours": 3957,
+    "conso_manquante": 0
+  },
+  "periode_apprentissage": "01/01/2016 - 31/12/2023",
+  "periode_test": "01/01/2024 - 31/10/2026",
+  "modeles": {
+    "Naïf (J-7)": {
+      "mape_pct": 5.9,
+      "mae_gwh": 75.6,
+      "rmse_gwh": 111.9,
+      "biais_gwh": 0.4
+    },
+    "Régression linéaire": {
+      "mape_pct": 3.7,
+      "mae_gwh": 41.9,
+      "rmse_gwh": 53.3,
+      "biais_gwh": -28.2
+    },
+    "XGBoost": {
+      "mape_pct": 2.11,
+      "mae_gwh": 25.6,
+      "rmse_gwh": 32.8,
+      "biais_gwh": -19.4
+    }
+  },
+  "intervalle_80": {
+    "couverture_pct": 75.3,
+    "largeur_moyenne_gwh": 76.8
+  },
+  "thermosensibilite": {
+    "gwh_par_jour_par_degre": 46.8,
+    "gw_par_degre": 1.95,
+    "effet_sobriete_gwh_par_jour": -80.7,
+    "effet_dimanche_gwh_par_jour": -152.4
+  },
+  "conso_moyenne_test_gwh": 1204.2
+}
